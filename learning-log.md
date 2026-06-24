@@ -10,3 +10,5 @@ I'm learning Git and version control to track my work.
 ## What I Learned Today
 - Git tracks changes to files over time
 - Already know about git
+- Today i started git
+

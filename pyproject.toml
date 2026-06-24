@@ -1,0 +1,10 @@
+[project]
+name = "testing-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic[vertex]>=0.97.0",
+    "litellm[proxy]>=1.83.0",
+]
